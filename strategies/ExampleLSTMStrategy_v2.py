@@ -10,7 +10,7 @@ import pandas as pd
 import talib.abstract as ta
 from technical import qtpylib
 
-from pandas import DataFrame
+from pandas import DataFramefasf
 from technical import qtpylib
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import Ridge
